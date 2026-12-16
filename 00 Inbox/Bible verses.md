@@ -1,0 +1,5 @@
+1. Whatever you do, do it well. (Ecc: 9:10)
+2. Work so hard, it becomes unreasonable that you fail, then let God handle the rest. (Prov: 14:23)
+3. Stop complaining with what you don't have and start mastering what you do have (Matt: 25:29)
+4. Do good things with good people. Be very picky about your inner circle (1 Cor: 15:33)
+5. Clarify your vision and align it with God. We are told. "Where there is no vision, people perish" . (Prov: 29:18)

@@ -1,0 +1,2 @@
+In English - "I'm lucky to have you"
+In Poetry - "Out of all the people in this world has created, Of all the roads I could have taken, and all the lives I could have lived, Some impossible miracle of timing allowed my story to cross paths with yours. And if I spend the rest of my life searching for a word greater than lucky. I still don't think it will be enough to explain what you are to me."

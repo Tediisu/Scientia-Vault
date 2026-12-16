@@ -1,0 +1,11 @@
+# Obsidian workspace & cache (per-machine, not meant to be versioned)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/.cache/
+.trash/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
